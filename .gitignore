@@ -1,0 +1,5 @@
+spider.sqlite
+spider.js
+__pycache__/
+*.png
+*.jpg
